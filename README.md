@@ -1,8 +1,15 @@
 # Abyaz Nabeel Fazl Mahardhika
 
-**Artificial Intelligence student at BINUS University**
+**Artificial Intelligence student at BINUS University · inference, edge AI, world models, robotics**
 
-I keep an Obsidian vault to work through how models are built, how data behaves, and what makes systems run.
+## What I'm working on
+
+- **Paper reproductions:** NeurIPS 2026 reproductions of *Learning Rate Matters* (re-tuning LoRA variants) and *ROVER* (reward-free exploration pretraining). Results and agent traces on [Hugging Face](https://huggingface.co/Aozoraa).
+- **Edge AI:** int4 quantization for a tiny LLM on an ESP32-S3. I traced an F1 collapse to one outlier column in the embedding matrix and recovered it with int4-aware training.
+- **World models:** a Dreamer-style world model for Breakout, built over 21 logged experiments. Build log at [outofgravity.xyz](https://outofgravity.xyz).
+- **Robotics:** [Sentinel Scout](https://github.com/Skyoathzero/sentinel-scout), a tethered micro-rover for gas-leak scouting with ROS 2 Nav2, LiDAR SLAM and a tether-aware planner.
+
+I also keep an Obsidian vault to work through how models are built, how data behaves, and what makes systems run.
 
 <a href="#user-content-learning-map">
 <picture>
@@ -11,7 +18,7 @@ I keep an Obsidian vault to work through how models are built, how data behaves,
 </picture>
 </a>
 
-[Learning map](#user-content-learning-map) · [Website](https://outofgravity.xyz) · [Repositories](https://github.com/Skyoathzero?tab=repositories)
+[Learning map](#user-content-learning-map) · [Website](https://outofgravity.xyz) · [Hugging Face](https://huggingface.co/Aozoraa) · [Repositories](https://github.com/Skyoathzero?tab=repositories)
 
 ## Learning map
 
